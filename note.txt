@@ -1,0 +1,6 @@
+npx skills add better-auth/skills
+npx @better-auth/cli@latest secret
+
+npx skills@latest add JavaScript-Mastery-Pro/skills
+
+npm run db:studio
