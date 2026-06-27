@@ -22,4 +22,12 @@ export class PrismaService implements OnModuleInit {
   get user() {
     return this.client.user;
   }
+
+  get hackathon() {
+    return this.client.hackathon;
+  }
+
+  get hackathonParticipant() {
+    return this.client.hackathonParticipant;
+  }
 }
